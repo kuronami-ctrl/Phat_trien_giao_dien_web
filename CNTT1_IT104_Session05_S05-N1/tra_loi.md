@@ -8,4 +8,4 @@
 | nền body |rgb(250, 248, 240) | #faf8f0 | background-color: rgb(250, 248, 240) |
 | chân trang | rgb(95, 95, 95) | #5f5f5f | color: rgb(95, 95, 95) |
 
-Màu chân trang đã chọn: `#5f5f5f` — Tỷ lệ tương phản đo được trên nền `#faf8f0`: `5.36 : 1` (đạt >= 4,5 : 1).
+Màu chân trang đã chọn: `#5f5f5f` — Tỷ lệ tương phản đo được trên nền `#faf8f0`: `6.01 : 1` (đạt >= 4,5 : 1).
