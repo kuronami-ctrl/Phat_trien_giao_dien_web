@@ -1,0 +1,27 @@
+Họ tên: Nguyễn Bùi Gia Bảo
+Mã sinh viên: B26DTCN121
+Lớp: CNTT1
+Mã đề A
+
+Câu 1
+- Trang mất màu do href="style.css", phải là css/style.css mới đúng, tính từ thư mục chứa index.html, tức là tìm /style.css. Tệp thật nằm ở css/style.css nên trả 404 cho nên trình duyệt không tải được CSS.
+- Sửa lại: <link rel="stylesheet" href="css/style.css">
+- Sửa màu trong Elements rồi tải lại thì màu không còn, vì DevTools chỉ sửa bản trong máy client.
+- Muốn lưu lâu dài thì sửa trong tệp nguồn css/style.css bằng VS Code rồi lưu.
+Câu 2
+- Đường dẫn ban đầu: /tim?buoi=sang.
+ + Ô chữ id="q" không có name nên không được gửi.
+ + Radio "buoi" đang checked nên được gửi.
+ + Checkbox "tang" không được chọn nên không có trong dữ liệu.
+- Sửa lại:
+<label for="q">Từ khóa</label>
+<input id="q" name="q" value="anh pho">
+
+- (for phải trùng id của ô, trước đó là for="tu" còn ô lại là id="q" nên bấm nhãn không có tác dụng)
+- Đường dẫn sau sửa: /tim?q=anh+pho&buoi=sang
+- Ô đánh dấu không có trong dữ liệu vì checkbox chỉ được gửi khi đang được chọn. Ô chưa chọn bị bỏ qua hoàn toàn.
+Câu 3
+Chữ A: teal. Chữ B: purple.
+Lý do: .note (bộ chọn lớp) có độ ưu tiên cao hơn p (bộ chọn thẻ), nên A lấy teal dù p viết sau. B không có lớp nên chỉ khớp p, thành purple.
+Thêm vào cuối tệp CSS:
+.note { color: navy; }
